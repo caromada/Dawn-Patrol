@@ -1,5 +1,12 @@
 #YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE
 #yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft
+2026 12 26 19 30  MM   MM   MM   3.4     8   7.3 224     MM  13.2  15.8    MM   MM   MM    MM
+2026 12 26 19 00  MM   MM   MM   3.6     7   7.3 206     MM  14.0  15.8    MM   MM   MM    MM
+2026 12 26 18 30  MM   MM   MM   3.7     8   7.1 205     MM  13.9  15.7    MM   MM   MM    MM
+2026 12 26 18 00  MM   MM   MM   3.9     7   7.1 201     MM  14.7  15.7    MM   MM   MM    MM
+2026 12 26 17 30  MM   MM   MM   4.0     8   6.9 217     MM  14.6  15.6    MM   MM   MM    MM
+2026 12 26 17 00  MM   MM   MM   3.6     7   6.9 205     MM  14.3  15.5    MM   MM   MM    MM
+2026 12 26 16 30  MM   MM   MM   3.5     7   7.0 202     MM  14.3  15.5    MM   MM   MM    MM
 2026 12 26 16 00  MM   MM   MM   3.4     7   6.9 203     MM    MM  15.5    MM   MM   MM    MM
 2026 12 26 15 30  MM   MM   MM   3.4    15   7.2 272     MM    MM  15.4    MM   MM   MM    MM
 2026 12 26 15 00  MM   MM   MM   3.5     7   7.0 216     MM    MM  15.5    MM   MM   MM    MM
@@ -41,10 +48,3 @@
 2026 12 25 21 00  MM   MM   MM   2.7    15   9.3 273     MM  11.8  15.6    MM   MM   MM    MM
 2026 12 25 20 30  MM   MM   MM   2.7    15   9.4 275     MM  12.3  15.5    MM   MM   MM    MM
 2026 12 25 20 00  MM   MM   MM   2.5    12   9.5 279     MM  13.0  15.4    MM   MM   MM    MM
-2026 12 25 19 30  MM   MM   MM   2.6    15   9.6 272     MM  13.6  15.4    MM   MM   MM    MM
-2026 12 25 19 00  MM   MM   MM   2.5    14   9.5 270     MM  13.4  15.4    MM   MM   MM    MM
-2026 12 25 18 30  MM   MM   MM   2.6    12   9.7 274     MM  13.4  15.2    MM   MM   MM    MM
-2026 12 25 18 00  MM   MM   MM   2.6    15   9.8 272     MM  13.4  15.2    MM   MM   MM    MM
-2026 12 25 17 30  MM   MM   MM   2.6    13   9.5 275     MM  13.4  15.0    MM   MM   MM    MM
-2026 12 25 17 00  MM   MM   MM   2.6    14   9.2 274     MM  13.6  14.9    MM   MM   MM    MM
-2026 12 25 16 30  MM   MM   MM   2.6    14   9.2 276     MM  13.5  14.7    MM   MM   MM    MM
